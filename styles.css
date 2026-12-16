@@ -1,9 +1,9 @@
 :root {
-  --bg: #708090;        /* SlateGray */
+  --bg: #334155;        /* SlateGray */
   --text: #0f172a;
   --muted: #475569;
   --accent: #1e3a8a;
-  --card: #ffffff;
+  --card: #c5c5c5;
   --border: #cbd5e1;
   --header-text: #ffffff;
 }
